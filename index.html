@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Joke Ismail</title>
+<meta name="description" content="The home of Nigerian romance author Joke Ismail. Read her stories, flip through chapters and follow her latest updates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,500&family=Newsreader:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&family=Mrs+Saint+Delafield&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11a2.5 2.5 0 00-4-4L4 15l-1 5zM14 6l4 4"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+<symbol id="i-lib" viewBox="0 0 24 24"><path d="M5 4v16M10 4v16M15.5 6.5l3.5 13M3 20h18"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+</svg>
+
+<header class="wrap top">
+  <a class="signature" href="#home" aria-label="Joke Ismail, home">Joke Ismail</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#home">Home</a><a href="#books">Books</a><a href="#about">About</a><a href="#journal">Journal</a><a href="#events">Events</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="libpill" href="#library">My library <svg class="i"><use href="#i-lib"/></svg></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg class="i"><use href="#i-menu"/></svg></button>
+</header>
+<nav class="menu wrap" id="menu" aria-label="Menu" hidden>
+  <a href="#home">Home</a><a href="#books">Books</a><a href="#about">About</a><a href="#journal">Journal</a><a href="#events">Events</a><a href="#contact">Contact</a><a href="#library">My library</a>
+</nav>
+
+<main>
+<!-- HOME -->
+<div class="view" data-v="home">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="kicker">Welcome to my world</p>
+      <h1>Stories that <em>stay</em> with you.</h1>
+      <p class="lede">Emotional journeys. Unforgettable characters. Books that feel like home.</p>
+      <div class="cta"><a class="btn pri" href="#books">Explore books <svg class="i"><use href="#i-arrow"/></svg></a><a class="btn" href="https://www.wattpad.com/user/jokeismail" target="_blank" rel="noopener">Read on Wattpad</a></div>
+    </div>
+    <div class="hi" role="img" aria-label="An open book. On the left page a woman in a white dress looks out over a flower field toward a lighthouse. The right page reads Chapter One, When Oranges Roll Downhill.">
+      <img src="images/hero.jpg" alt="" width="1536" height="1024" fetchpriority="high">
+      <div class="hi-t" aria-hidden="true"><span class="hi-eb">Chapter One</span><span class="hi-o">&#10022;</span><span class="hi-h">When Oranges<br>Roll Downhill</span><span class="hi-p">Whoever invented hills in Istanbul clearly had a grudge against people with groceries and zero patience.</span></div>
+    </div>
+  </section>
+
+  <section class="sec wrap shelf">
+    <div>
+      <p class="kicker">Explore my books</p>
+      <h2 class="h2">Find your next favourite story.</h2>
+      <a class="link" href="#books">View all books <svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="shelf-items">
+      <article class="panel bk">
+        <div class="bookcover" data-cover aria-hidden="true"></div>
+        <div>
+          <h3>What We Choose to Call Love</h3>
+          <p>A crown left behind. A love chosen anyway.</p>
+          <button class="btn pri" data-read>Read the first chapters</button>
+        </div>
+      </article>
+      <article class="panel soon">
+        <p class="kicker plain">Coming soon</p>
+        <h3>More books are on the way.</h3>
+        <p>We&rsquo;ll drop updates here as soon as new books are ready.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec wrap">
+    <p class="kicker">Readers say</p>
+    <h2 class="h2">Kind words from <em>Wattpad</em>.</h2>
+    <div class="reviews" id="rv-home"></div>
+  </section>
+
+  <section class="sec wrap trio">
+    <div class="panel">
+      <div class="mono" aria-hidden="true">JI</div>
+      <p class="kicker">Behind the words</p>
+      <h3>About the author</h3>
+      <p>Joke Ismail is a Nigerian author and an active Wattpad writer, best known for the ongoing romance <em>What We Choose to Call Love</em>.</p>
+      <a class="link" href="#about">More about me <svg class="i"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="panel quote">
+      <span class="mark" aria-hidden="true">&ldquo;</span>
+      <p class="q">Just a girl romanticizing life and fiction.</p>
+      <span class="by" aria-label="Joke Ismail">Joke Ismail</span>
+    </div>
+    <div class="panel follow">
+      <p class="kicker">Join my journey</p>
+      <h3>Follow the story</h3>
+      <a href="https://www.tiktok.com/@romlah___08" target="_blank" rel="noopener"><b>TikTok</b><span>@romlah___08</span></a>
+      <a href="https://www.wattpad.com/user/jokeismail" target="_blank" rel="noopener"><b>Wattpad</b><span>@jokeismail</span></a>
+    </div>
+  </section>
+</div>
+
+<!-- BOOKS -->
+<div class="view" data-v="books" hidden>
+  <section class="wrap detail">
+    <div class="bookcover" data-cover aria-hidden="true"></div>
+    <div>
+      <p class="kicker">A novel</p>
+      <h1>What We Choose to Call Love</h1>
+      <p class="tl">A crown left behind. A love chosen anyway.</p>
+      <ul class="chips"><li>Romance</li><li>Grumpy &times; sunshine</li><li>Opposites attract</li><li>Nigerian-set</li><li>Ongoing, 79 parts</li></ul>
+      <p>Safeera Teniola Adewoyin is an Omo Oba, a Yoruba princess from Lagos, studying abroad and keeping her royal name to herself. Marwan Bin Abd Azeez is a calm, wealthy Arab businessman expanding his family&rsquo;s logistics company into West Africa.</p>
+      <p>She is loud and unfiltered. He is quiet and controlled. Neither of them plans for the other.</p>
+      <div class="cta" style="margin-top:20px"><button class="btn pri" data-read>Read the first chapters</button><a class="btn" href="https://www.wattpad.com/user/jokeismail" target="_blank" rel="noopener">Read the full story on Wattpad</a></div>
+    </div>
+  </section>
+
+  <section class="sec wrap">
+    <p class="kicker">Reader reviews</p>
+    <h2 class="h2">What readers are <em>saying</em>.</h2>
+    <p class="muted" style="margin:8px 0 0">Comments left on the story on Wattpad.</p>
+    <div class="reviews" id="rv-list"></div>
+    <div class="reviews" id="rv-live"></div>
+    <form class="panel rform" id="rv-form" novalidate>
+      <h3 class="h2" style="font-size:1.6rem">Leave a review</h3>
+      <label for="rv-name">Your name</label>
+      <input id="rv-name" maxlength="60" autocomplete="nickname" placeholder="Your name or Wattpad handle">
+      <label for="rv-text">Your review of What We Choose to Call Love</label>
+      <textarea id="rv-text" rows="4" maxlength="600" placeholder="What did you think of the story?"></textarea>
+      <div class="row"><button class="btn pri" id="rv-send" type="submit">Post review</button><p id="rv-msg" role="status"></p></div>
+      <div id="rv-fb" hidden>
+        <label for="rv-copy">Your review, ready to send</label>
+        <textarea id="rv-copy" rows="4" readonly></textarea>
+        <p class="muted" style="margin:6px 0 0">Email it to <b>jokeromlah@gmail.com</b> and Joke will see it.</p>
+      </div>
+    </form>
+  </section>
+
+  <section class="sec wrap">
+    <div class="panel soon" style="max-width:640px">
+      <p class="kicker plain">Coming soon</p>
+      <h3>More books are on the way.</h3>
+      <p>We&rsquo;ll drop updates here as soon as new books are ready.</p>
+    </div>
+  </section>
+</div>
+
+<!-- ABOUT -->
+<div class="view" data-v="about" hidden>
+  <section class="wrap sec aboutgrid">
+    <div class="panel">
+      <div class="mono" aria-hidden="true">JI</div>
+      <p class="kicker">Behind the words</p>
+      <h1 class="h2">About Joke Ismail</h1>
+      <p style="margin-top:14px">Joke Ismail is a Nigerian author and an active Wattpad writer (@jokeismail), best known for the ongoing, Nigerian-set romance <em>What We Choose to Call Love</em>.</p>
+      <p>The story runs to 79 parts so far. It is a &ldquo;grumpy &times; sunshine&rdquo; and &ldquo;opposites attract&rdquo; love story that follows Safeera Teniola Adewoyin, a Lagos royal (Omo Oba) studying abroad, and Marwan Bin Abd Azeez, a calm, wealthy Arab businessman expanding his family&rsquo;s logistics company in West Africa.</p>
+      <div class="cta" style="margin-top:18px"><a class="btn pri" href="https://www.wattpad.com/user/jokeismail" target="_blank" rel="noopener">Wattpad</a><a class="btn" href="https://www.tiktok.com/@romlah___08" target="_blank" rel="noopener">TikTok</a></div>
+    </div>
+    <div class="panel quote">
+      <span class="mark" aria-hidden="true">&ldquo;</span>
+      <p class="q">Just a girl romanticizing life and fiction.</p>
+      <span class="by" aria-label="Joke Ismail">Joke Ismail</span>
+    </div>
+  </section>
+</div>
+
+<!-- JOURNAL / EVENTS / LIBRARY -->
+<div class="view" data-v="journal" hidden><section class="wrap sec"><div class="empty"><svg class="i"><use href="#i-pen"/></svg><h2>Journal</h2><p>Nothing here yet. Journal entries will appear here as soon as Joke posts them.</p></div></section></div>
+<div class="view" data-v="events" hidden><section class="wrap sec"><div class="empty"><svg class="i"><use href="#i-cal"/></svg><h2>Events</h2><p>Nothing here yet. Upcoming events will appear here when they are scheduled.</p></div></section></div>
+<div class="view" data-v="library" hidden><section class="wrap sec"><div class="empty"><svg class="i"><use href="#i-lib"/></svg><h2>My library</h2><p>Nothing here yet. Whatever Joke adds to her library will appear here.</p></div></section></div>
+
+<!-- CONTACT -->
+<div class="view" data-v="contact" hidden>
+  <section class="wrap sec" style="max-width:720px">
+    <p class="kicker">Get in touch</p>
+    <h1 class="h2">Say hello.</h1>
+    <p class="muted" style="margin-top:10px">Questions, kind words or collaboration ideas are all welcome.</p>
+    <div class="lines">
+      <div class="ln"><b>Email</b><span id="mail">jokeromlah@gmail.com</span><button class="btn" id="copymail" style="height:40px">Copy address</button></div>
+      <a href="https://www.tiktok.com/@romlah___08" target="_blank" rel="noopener"><b>TikTok</b><span>@romlah___08</span></a>
+      <a href="https://www.wattpad.com/user/jokeismail" target="_blank" rel="noopener"><b>Wattpad</b><span>@jokeismail</span></a>
+    </div>
+    <p id="mailmsg" role="status" class="muted" style="margin-top:12px"></p>
+  </section>
+</div>
+</main>
+
+<footer class="wrap foot"><span>&copy; 2026 Joke Ismail</span><span>Stories that stay with you.</span></footer>
+<nav class="tabs" aria-label="Quick links">
+  <a href="#home"><svg class="i"><use href="#i-home"/></svg>Home</a>
+  <a href="#books"><svg class="i"><use href="#i-book"/></svg>Books</a>
+  <a href="#journal"><svg class="i"><use href="#i-pen"/></svg>Journal</a>
+  <a href="#about"><svg class="i"><use href="#i-user"/></svg>About</a>
+  <a href="#library"><svg class="i"><use href="#i-lib"/></svg>Library</a>
+</nav>
+
+<div id="reader" lang="en-GB" hidden role="dialog" aria-modal="true" aria-label="Read What We Choose to Call Love">
+  <header class="wrap"><b>Joke Ismail</b><button class="rbtn" id="rclose">Close</button></header>
+  <div id="stage" aria-label="Book. Swipe, drag, tap or use the arrow keys to turn pages.">
+    <div id="floor"></div>
+    <div id="par"><div id="tilt"><div id="book"></div></div></div>
+  </div>
+  <footer class="wrap"><button class="rbtn" id="prev" aria-label="Previous page">&larr;</button><p id="lab" aria-live="polite">Cover</p><button class="rbtn pri" id="next" aria-label="Next page">Open the book</button></footer>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
