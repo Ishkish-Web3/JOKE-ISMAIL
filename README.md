@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Joke Ismail author website
 
 A plain HTML, CSS and JavaScript site. No build step and no dependencies.
@@ -20,3 +21,7 @@ Open `index.html` in a browser, or in VS Code use the Live Server extension (rig
 - The review form saved reviews to a Claude database in the preview. On your own hosting that database does not exist, so the form shows a "copy and email it" fallback. To take reviews on a live site, connect a form service or a small backend.
 - Fonts load from Google Fonts, so the site needs an internet connection to show them.
 - To publish for free, push to GitHub and turn on GitHub Pages (Settings, Pages, deploy from the main branch).
+=======
+# JOKE-ISMAIL
+Step into Joke Ismail's world of emotional journeys and unforgettable characters. Browse her books, open a story and flip the pages like a real hardcover, read what readers are saying, and follow Joke on Wattpad and TikTok to hear about new releases first.
+>>>>>>> origin/main
